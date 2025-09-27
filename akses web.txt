@@ -1,0 +1,4 @@
+login http://localhost/master/public/index.php/login
+
+admin
+123
